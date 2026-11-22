@@ -12,8 +12,11 @@ camera module sits on two rigid boards; there is no FFC between them.
 The Stamp-P4 exposes MIPI-CSI only on its top-side J2, so the camera circuit
 cannot live on the main board: it is a small board stacked on the module.
 
-This project is separate from `stamp-p4-cam-recorder` (Stamp-P4 + ArduCam
-B0335/OV9782), which stays unchanged. The SC035HGS circuit follows
+The main board carries no camera part, so it is also the main board of
+`stamp-p4-cam-recorder` (Stamp-P4 + ArduCam B0335/OV9782): that adapter's J1
+sits within 0.2 mm of this adapter's J1 and its outline lies inside this
+adapter's overhang, which the main board already keeps clear. H5/H6 stay unused
+with the B0335 adapter. The board is maintained only here. The SC035HGS circuit follows
 `sc035hgs-esp32-p4x-camera-adapter-mod` (commit 6aea7f5), which remains the
 ground board for the ESP32-P4 Function EV board.
 
