@@ -113,10 +113,15 @@ pcb-review, and published to the project's `.kicad_pcb` with its rules.
   then `pcb-sp4sc-main-r2` after the H1–H6 attribute update; review
   `pcbrev-sp4sc-main-r5`: pass, release allowed, schematic parity pass. DRC 0
   errors, 0 unconnected. PWR_5V is 0.5 mm.
-- Open `should` items: eight SD/CD signal layer changes without a GND via
-  within 2 mm, the GND planes necking between clustered SD vias, the SD
-  pull-up stubs (12–15 mm), the DM3D-SF courtyard leaving part of
-  its body out, and the Stamp-P4 footprint having no courtyard.
+- Pre-release pass (2026-12-09): every SD/CD signal layer change has a GND
+  via within 2 mm and the inner GND planes pass between the SD vias; the
+  pull-ups stay on the top side (single-sided assembly) next to the SD
+  transition vias, R5/R2/R6 between J2 and the module pads and R4/R3 left of
+  J2, so their stubs are about 1–5 mm; CAN_H/CAN_L from U3 to J3 are a
+  coupled 12.30 mm pair; +5V runs from J1 as a 1.2 mm B.Cu trunk into the
+  module through three vias. DRC 0 errors, 0 warnings, 0 unconnected.
+- Still open: the DM3D-SF courtyard leaves part of its body out, and the
+  Stamp-P4 footprint has no courtyard.
 - H1–H6 are excluded from the BOM and position files in the schematic. The
   first sync had dropped the exclusion because the generated mounting-hole
   symbols were `in_bom yes`; fixing the symbols and updating the routed board
