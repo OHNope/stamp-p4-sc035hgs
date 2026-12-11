@@ -10311,7 +10311,7 @@
 		(descr "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)")
 		(tags "SOIC SO")
 		(property "Reference" "U3"
-			(at 0 -3.4 90)
+			(at 0 3.4 90)
 			(layer "F.SilkS")
 			(uuid "1182ad51-5eab-457d-9420-fe8894cacfd8")
 			(effects
@@ -10748,6 +10748,97 @@
 			)
 			(rotate
 				(xyz 0 0 0)
+			)
+		)
+	)
+	(gr_text "GND"
+		(at 109 77.95 0)
+		(layer "F.SilkS")
+		(uuid "02334734-b830-4d13-8f75-9e94ce2fcb5e")
+		(effects
+			(font
+				(size 1 0.7)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "C_L"
+		(at 111.5 77.95 0)
+		(layer "F.SilkS")
+		(uuid "eabe62e7-4a08-45d5-955e-2c856d419119")
+		(effects
+			(font
+				(size 1 0.7)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "C_H"
+		(at 114 77.95 0)
+		(layer "F.SilkS")
+		(uuid "c90ad62a-6b39-4af1-ab22-8fdf862f5c70")
+		(effects
+			(font
+				(size 1 0.7)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "CAN (XH)"
+		(at 117.3 75.2 0)
+		(layer "F.SilkS")
+		(uuid "42ad1f4f-f4d5-4b94-99e9-045ffb62afc3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "5V"
+		(at 106.7 84.2 0)
+		(layer "F.SilkS")
+		(uuid "375bae3e-22c9-41d2-a51a-c8b35afcb2fa")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "GND"
+		(at 106.65 87.75 0)
+		(layer "F.SilkS")
+		(uuid "2ca5c102-e043-48bc-92d3-042210c7735e")
+		(effects
+			(font
+				(size 1 0.7)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "C109"
+		(at 135 69 0)
+		(layer "F.SilkS")
+		(uuid "dc035adf-5ccc-4d8a-b275-61e821289c0d")
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.3)
+			)
+		)
+	)
+	(gr_text "SHA HIROYASU"
+		(at 135 75 0)
+		(layer "F.SilkS")
+		(uuid "c70eb03a-2069-448d-a41d-b7441f66a323")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.25)
 			)
 		)
 	)
